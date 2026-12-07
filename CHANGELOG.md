@@ -5,6 +5,32 @@ All notable changes to this project will be documented in this file.
 This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and follows [Semantic Versioning](https://semver.org/).
 
+## [0.1.4] - 2026-12-07
+
+### Build system 🛠️
+
+- Raise the minor version for a breaking change before 1.0 (#20)
+
+### CI/CD ⚙️
+
+- Move shared workflows to v2.1 (#16)
+- Release through the shared workflows (#24)
+
+### Fixed 🐛
+
+- Update rust crate jiff to 0.2.46 (#17)
+- Update rust crate jiff to v1 (#18)
+- Update rust crate jiff to 1.0.2 (#21)
+- Update url to 2.5.9 (#23)
+- Update rust crate anyhow to 1.0.105 (#22)
+- Update rust crate jiff to 1.0.3 (#25)
+- Update rust crate jiff to 1.1.0 (#26)
+- Update rust crate serde_json to 1.0.157 (#27)
+
+### Miscellaneous 🧹
+
+- Update svaroglab/.github action to v3 (#19)
+
 ## [0.1.3] - 2026-11-11
 
 ### Build system 🛠️
